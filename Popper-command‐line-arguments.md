@@ -50,4 +50,6 @@ options:
 
 ...that is a very confusing parameter. That parameter only influences the maximum number of rules in a program *when learning recursive programs*. It is otherwise ignored.
 
+Even in a recursive context, Popper could learn more rules than the `max-rules` limit.
+
 (This *is* mentioned in the online help, but could be missed.)
